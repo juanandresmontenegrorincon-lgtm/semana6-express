@@ -1,0 +1,1 @@
+Recibir reportes estructurados (JSON) permite automatizar el registro, validar datos, priorizar emergencias y generar estadísticas. Esto acelera la respuesta a problemas ciudadanos, evita ambigüedades y mejora la transparencia. Además, facilita la integración con otros sistemas como mapas o dashboards.
